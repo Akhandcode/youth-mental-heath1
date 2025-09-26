@@ -1,0 +1,7 @@
+- [x] Add GEMINI_API_KEY constant in server.js
+- [x] Update chat endpoint to use the constant instead of process.env
+- [ ] Test the app with a valid API key
+- [x] Implement login functionality with modal and API call
+- [x] Make "Consult a Professional" card functional with modal showing suggested professionals
+- [x] Make "About Our Mission" card functional with modal displaying mission statement
+- [x] Update login button to show user status and logout option when logged in
