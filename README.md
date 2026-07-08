@@ -1,6 +1,6 @@
 # Aura - Mental Health AI Companion
 
-A full-stack youth mental health web application with a cyber-glow dark theme. Features an AI chat interface, appointment booking, and user authentication.
+A full-stack Youth mental health web application with a cyber-glow dark theme. Features an AI chat interface, appointment booking, and user authentication.
 
 ## Features
 
